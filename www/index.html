@@ -160,13 +160,16 @@
 
         <div class="hero-inner">
             <div class="hero-head">
+                <!-- the cube and the headline lead to the app's home: one destination,
+                     so the cube's copy of the link is out of the tab order. Dice are
+                     thrown from the logos of the top bar and the footer. -->
                 <div class="hero-logo-wrap">
-                    <button class="throw-die" type="button" data-throw-die data-toy="logo" aria-label="Ролебаза — бросить d20" title="Бросить d20">
+                    <a class="hero-go hero-go--cube" href="https://beta.rolebaza.ru/?utm_source=rolebaza.ru&amp;utm_medium=landing&amp;utm_content=hero" data-goal="app_open" title="На главную Ролебазы" tabindex="-1" aria-hidden="true">
                         <img class="hero-logo" src="img/logo-v2.svg" alt="" width="160" height="183">
-                    </button>
+                    </a>
                 </div>
                 <div class="hero-headtext">
-                    <h1>Виртуальный стол для<br><span class="ini">Н</span>астольных <span class="ini">Р</span>олевых <span class="ini">И</span>гр</h1>
+                    <h1><a class="hero-go" href="https://beta.rolebaza.ru/?utm_source=rolebaza.ru&amp;utm_medium=landing&amp;utm_content=hero" data-goal="app_open" title="На главную Ролебазы">Виртуальный стол для<br><span class="ini">Н</span>астольных <span class="ini">Р</span>олевых <span class="ini">И</span>гр</a></h1>
                     <!-- for those new to the hobby: two questions, each opens a short answer (js/asks.js) -->
                     <div class="asks">
                         <button class="ask" type="button" aria-expanded="false" aria-controls="ask-nri"><svg aria-hidden="true"><use href="img/icons.svg#lu-circle-question-mark"/></svg>Что такое НРИ?</button>
@@ -1069,12 +1072,12 @@
 <!-- ============ FOOTER ============ -->
 <footer class="footer">
     <div class="footer-top">
-        <a class="brand" href="https://beta.rolebaza.ru/?utm_source=rolebaza.ru&amp;utm_medium=landing&amp;utm_content=footer" data-goal="app_open">
-            <span class="brand-mark brand-mark--logo">
+        <div class="brand">
+            <button class="brand-mark brand-mark--logo throw-die" type="button" data-throw-die data-toy="logo" aria-label="Бросить d20" title="Бросить d20">
                 <img class="brand-logo" src="img/logo-v2.svg" alt="" width="44" height="50">
-            </span>
-            <span class="brand-word"><span class="ini">Р</span>олебаза</span>
-        </a>
+            </button>
+            <a class="brand-word" href="https://beta.rolebaza.ru/?utm_source=rolebaza.ru&amp;utm_medium=landing&amp;utm_content=footer" data-goal="app_open"><span class="ini">Р</span>олебаза</a>
+        </div>
         <div class="footer-links">
             <a href="https://t.me/rolebaza">Telegram</a>
             <a href="https://vk.com/rolebaza">ВКонтакте</a>

@@ -1,7 +1,8 @@
 /*
   The die is decoration: three.js + cannon.js weigh ~700 KB, and no die lies on
   the page until the visitor asks for one. So the libs are fetched only on
-  intent — the pointer over a Ролебаза logo ([data-throw-die]), its focus or a
+  intent — the pointer over the Ролебаза logo of the top bar or the footer
+  ([data-throw-die]; the hero's cube is a link to the app), its focus or a
   click — from our own server (paths on #dice-overlay, versioned with the rest
   of the page's assets). Clicks made while they load are kept and played after.
 
