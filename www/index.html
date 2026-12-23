@@ -26,6 +26,7 @@
     <meta name="twitter:image" content="https://rolebaza.ru/img/background.jpg">
 
     <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/winter.css">
 
     <!-- the top bar grows lower as the page scrolls -->
     <script defer src="js/topbar-shrink.js"></script>
@@ -63,6 +64,8 @@
     <script defer src="js/roll-card.js"></script>
 
     <!-- the finale's campfire comes alive on hover -->
+    <!-- winter look Dec 20 – Jan 14 (Moscow): before campfire.js, it swaps the finale picture first -->
+    <script defer src="js/winter.js"></script>
     <script defer src="js/campfire.js"></script>
 
     <!-- FAQ: an answer slides open softly -->
@@ -964,7 +967,7 @@
         <!-- the campfire comes alive on hover (js/campfire.js): light, the fire's core, sparks -->
         <figure class="campfire">
             <span class="campfire__stage">
-                <img src="img/campfire.avif" alt="Партия приключенцев отдыхает у костра" loading="lazy" width="960" height="600">
+                <img src="img/campfire.avif" data-winter-src="img/campfire-winter.avif" alt="Партия приключенцев отдыхает у костра" loading="lazy" width="960" height="600">
                 <canvas class="campfire__fx" aria-hidden="true"></canvas>
             </span>
         </figure>
@@ -1070,7 +1073,7 @@
 
 
 <!-- ============ FOOTER ============ -->
-<footer class="footer">
+<footer class="footer" data-winter-snowman="img/winter/snowman.webp">
     <div class="footer-top">
         <div class="brand">
             <button class="brand-mark brand-mark--logo throw-die" type="button" data-throw-die data-toy="logo" aria-label="Бросить d20" title="Бросить d20">
