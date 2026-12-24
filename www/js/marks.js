@@ -36,8 +36,8 @@
   }
 
   // account-marks.ts: kind per tag, and the order of kinds on the row
-  var TAG_KIND = { player: 'self', master: 'self', founder: 'cohort', pioneer: 'cohort', keeper: 'cohort' };
-  var TAG_ORDER = ['player', 'master', 'founder', 'pioneer', 'keeper'];
+  var TAG_KIND = { player: 'self', master: 'self', founder: 'cohort', pioneer: 'cohort', keeper: 'cohort', seeker: 'cohort' };
+  var TAG_ORDER = ['player', 'master', 'founder', 'pioneer', 'keeper', 'seeker'];
   var KIND_ORDER = { official: 0, participation: 1, achievement: 2, cohort: 3, self: 4 };
   // AccountMark.tsx: label, colour, shape and icon of a tag mark
   var TAG = {
@@ -45,7 +45,8 @@
     master:  { ru: 'Мастер игр',    hue: '#d4a41c', shape: 'torn',    icon: 'pen-tool' },
     founder: { ru: 'Основатель',    hue: '#e0b400', shape: 'rounded', icon: 'shield' },
     pioneer: { ru: 'Первопроходец', hue: '#e8894a', shape: 'rounded', icon: 'compass' },
-    keeper:  { ru: 'Хранитель',     hue: '#a95fa8', shape: 'rounded', icon: 'shield-half' }
+    keeper:  { ru: 'Хранитель',     hue: '#a95fa8', shape: 'rounded', icon: 'shield-half' },
+    seeker:  { ru: 'Искатель',      hue: '#1f9e9a', shape: 'rounded', icon: 'telescope' }
   };
   // mark-look.ts tierMarkHue: the rarity colour of the level, toned
   var TIER = {
@@ -56,7 +57,7 @@
   };
   var KNOWN_ICONS = ['crown', 'castle', 'heart', 'compass', 'pen-tool', 'book-open', 'dice-5', 'shield',
     'users', 'scroll-text', 'coins', 'gamepad-2', 'music', 'mic', 'swords', 'map', 'infinity',
-    'hard-drive', 'sparkles', 'book-open-check', 'shield-half', 'user-round'];
+    'hard-drive', 'sparkles', 'book-open-check', 'shield-half', 'user-round', 'telescope'];
 
   /* ---- colour helpers (rarity-palette.ts toneHexColor, mark-look.ts badgeMarkHue) ---- */
   function tone(hex, amount) {
